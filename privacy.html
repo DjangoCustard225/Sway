@@ -41,6 +41,15 @@ including the Limited Use requirements.</p>
 </ul>
 <p>Apart from the sign-in token and caches, this can be included in your own iCloud or computer backups.</p>
 
+<h2>How Google data is protected</h2>
+<ul>
+<li>Everything sent between your device and Google is encrypted in transit with HTTPS (TLS).</li>
+<li>The sign-in token is kept in the iOS Keychain, which is encrypted and which other apps can't read.</li>
+<li>Connection details and cached previews are kept in the app's own storage, which iOS keeps apart from other
+apps and encrypts when the device has a passcode.</li>
+<li>Access is read-only, and no copy is kept anywhere outside your device and its backups.</li>
+</ul>
+
 <h2>Other connections</h2>
 <p>For FTP, SFTP, WebDAV and Jellyfin servers, your device connects directly to the server you enter. Passwords are
 kept in the iOS Keychain. FTP, and WebDAV or Jellyfin without HTTPS, do not encrypt what is sent.</p>
@@ -52,11 +61,16 @@ it, so the server can remember your place. This goes only to the server you adde
 <ul>
 <li>Removing a Google Drive connection deletes its sign-in token from the device and asks Google to revoke
 Sway's access, unless another connection in Sway uses the same account.</li>
+<li>Previews already saved can be deleted in Sway under Settings, Storage, Clear Thumbnails. iOS may also clear them
+when it needs space.</li>
+<li>Where you stopped in each video can be deleted under Settings, Playback, Reset Resume Positions.</li>
 <li>You can also revoke access at any time at
 <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
 <li>Deleting the app removes its files and settings. Revoke access or remove the connection first, so no
 sign-in stays active.</li>
 </ul>
+<p>The developer holds none of your data, so there is nothing to delete on our side. For help deleting it from your
+device, write to the address below.</p>
 
 <h2>Changes and contact</h2>
 <p>Changes to this policy are posted on this page with a new date. Questions:
